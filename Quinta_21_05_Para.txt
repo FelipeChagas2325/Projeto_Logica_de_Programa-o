@@ -1,0 +1,23 @@
+Algoritmo "Quinta_21_05_Para"
+
+// Disciplina: Algoritmos
+// Professor: Conrado Salomé Ribeiro
+// Descrição: Descreva o que o algoritmo faz
+// Autor(a): Nome do(a) aluno(a)
+// Data: 21/05/2026
+
+Var
+  i:inteiro
+
+
+Inicio
+  i<-0
+  escreval("1 ao 5")
+
+  para i de 1 ate 5 faca
+    escreval("O valor de i: ", i)
+  fimpara
+
+
+
+fimalgoritmo

@@ -1,0 +1,72 @@
+Algoritmo "Quinta_28_05_vetores"
+
+
+Var
+  idades: vetor [1..5] de inteiro
+  nome: vetor [1..5] de caracter
+  salario: vetor [1..5] de real
+  status: vetor [1..5] de logico
+
+
+
+Inicio
+
+//Vetor de idades
+  idades[1]<-25
+  idades[2]<-30
+  idades[3]<-15
+  idades[4]<-23
+  idades[5]<-37
+  
+  escreval("")
+  escreval("A sua idade é: ", idades[1], " anos")
+  escreval("A sua idade é: ", idades[2]," anos")
+  escreval("A sua idade é: ", idades[3]," anos")
+  escreval("A sua idade é: ", idades[4]," anos")
+  escreval("A sua idade é: ", idades[5]," anos")
+
+  
+  //Vetor de nomes
+  nome [1]<-"Felipe Chagas"
+  nome [2]<- "Gabriela Chagas"
+  nome [3]<- "Marta Chagas"
+  nome [4]<-"Fernando Chagas"
+  nome [5]<- "Hyury Chagas"
+  
+  escreval("")
+  escreval("Seu nome é: ", nome[1])
+  escreval("Seu nome é: ", nome[2])
+  escreval("Seu nome é: ", nome[3])
+  escreval("Seu nome é: ", nome[4])
+  escreval("Seu nome é: ", nome[5])
+  
+  //Vetor de salario
+  salario [1]<-9875.22
+  salario [2]<-1987.56
+  salario [3]<-2598.88
+  salario [4]<-4587.53
+  salario [5]<-7598.82
+  
+  escreval("")
+  escreval("Seu salario é: ", salario[1])
+  escreval("Seu salario é: ", salario[2])
+  escreval("Seu salario é: ", salario[3])
+  escreval("Seu salario é: ", salario[4])
+  escreval("Seu salario é: ", salario[5])
+  
+  //Vetor logico
+  status[1]<-verdadeiro
+  status[2]<-falso
+  status[3]<-falso
+  status[4]<-verdadeiro
+  status[5]<-verdadeiro
+  
+  escreval("")
+  escreval("Acessou o sistema ", status[1])
+  escreval("Acessou o sistema ", status[2])
+  escreval("Acessou o sistema ", status[3])
+  escreval("Acessou o sistema ", status[4])
+  escreval("Acessou o sistema ", status[5])
+
+
+fimalgoritmo

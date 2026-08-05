@@ -1,0 +1,19 @@
+Algoritmo "Terca_26_05_Multiplicacao"
+
+Var
+  cont,i: inteiro
+
+Inicio
+  para cont de 0 ate 10 passo 1 faca
+
+    escreval("")
+    escreval("Tabuada do ", cont)
+    escreval("")
+    para i de 0 ate 10 passo 1 faca
+      escreval (cont, " x ", i , " = ", i * cont )
+    fimpara
+  fimpara
+
+
+
+fimalgoritmo

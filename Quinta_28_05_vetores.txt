@@ -1,0 +1,16 @@
+Algoritmo "Quinta_28_05_vetores"
+
+
+Var
+  idades: vetor [1..5] de inteiro
+
+
+Inicio
+
+  idades[1]<-25
+  idades[2]<-30
+  idades[3]<-15
+  idades[4]<-23
+  idades[5]<-37
+
+fimalgoritmo

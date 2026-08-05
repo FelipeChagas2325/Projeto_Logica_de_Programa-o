@@ -1,0 +1,61 @@
+Algoritmo "Terca_19_05_Calculadora"
+
+
+Var
+  num1,num2,result:real
+  opcao:inteiro
+  operacao:caractere
+
+
+
+
+Inicio
+  escreval("Insira o Número")
+  leia(num1)
+  escreval("Insira o Número")
+  leia(num2)
+  escreval("Calculadora")
+  escreval("Escolha uma opção")
+  escreval("1-Somar")
+  escreval("2-subtrair")
+  escreval("3-dividir")
+  escreval("4-multiplicar")
+  escreval("5-Sair")
+  leia(opcao)
+
+  escolha(opcao)
+  caso 1
+    result<-num1+num2
+    operacao<-"Soma"
+
+  caso 2
+    result<-num1-num2
+    operacao<-"subtração"
+
+  caso 3
+   se num2 = 0 entao
+   result<-0
+   senao
+   result<-num1/num2
+   operacao<-"dividir"
+   fimse
+  outrocaso
+  escreval("opção Invalida")
+fimescolha
+  caso 4
+    result <- num1 * num2
+    operacao<-"multiplicação"
+
+  outrocaso
+    escreval("Você Saiu do Sistema")
+
+  
+  escreval("O Resultado da " ,operacao, " de " ,num1, " e ", num2, " é: ",result)
+
+
+
+
+
+
+
+fimalgoritmo

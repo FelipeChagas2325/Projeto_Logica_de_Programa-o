@@ -1,0 +1,42 @@
+Algoritmo "Terca_12_05"
+
+
+
+Var
+
+
+Var
+// tipo inteiro
+   idade: inteiro
+   //tipo real
+   preco, media: real
+   //tipo caracter
+   nome: caracter
+   //tipo lógico
+   temDesconto: logico
+
+
+Inicio
+ escreval("Sistema para mostrar a idade inserida")
+   escreval("Escrevendo e pulando linha")
+   //atribuindo valores as variáveis
+   idade <- 25
+   preco <- 49
+   media <- (10 + 10)/2
+   temDesconto <- verdadeiro
+   escreval("Sua idade:", idade)
+   escreval("O preço foi:", preco)
+   escreval("Sua média é:", media)
+   escreval("Seu desconto é:", temDesconto)
+
+
+
+fimalgoritmo
+
+
+Inicio
+
+
+
+
+fimalgoritmo

@@ -1,0 +1,23 @@
+Algoritmo "Soma"
+
+var
+num: vetor[1..5] de inteiro
+i, soma: inteiro
+media: real
+
+
+inicio
+soma <-0
+
+Para i de 1 até 5 faça
+    Escreval("Digite um número: ")
+    Leia(num [i])
+    soma <-soma + num [i]
+FimPara
+
+media <-soma / i
+
+Escreval("Soma dos valores: ", soma)
+Escreval("Média: ", media)
+
+FimAlgoritmo

@@ -1,0 +1,28 @@
+Algoritmo "Quinta_14_05_variaveis"
+
+
+
+Var
+nome:caractere
+preco,media:real
+bandeira:logico
+
+
+
+
+Inicio
+//Atribuindo valores as variáveis
+
+escreval("Trabalhando com variáveis")
+
+nome<-"Senac São Paulo"
+preco<-59.85
+media<-(5.5+20.55)/2
+bandeira<-falso
+
+escreval("Seu nome é " ,nome)
+escreval("O produto custa " ,preco)
+escreval("Sua média é " ,media)
+escreval("Acesso ao sistema autorizado " ,bandeira)
+
+fimalgoritmo

@@ -1,0 +1,22 @@
+Algoritmo "terca_19_05_idade"
+
+// Disciplina: Algoritmos
+// Professor: Conrado Salomé Ribeiro
+// Descrição: Descreva o que o algoritmo faz
+// Autor(a): Nome do(a) aluno(a)
+// Data: 19/05/2026
+
+Var
+idade: inteiro
+
+Inicio
+escreval("Digite sua idade:")
+leia(idade)
+
+se idade >= 18 entao
+escreval("Você é maior de idade.")
+senao
+escreval("Você é manor de idade.")
+fimse
+
+fimalgoritmo

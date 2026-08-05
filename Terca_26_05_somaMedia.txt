@@ -1,0 +1,21 @@
+Algoritmo "Terca_26_05_somaMedia"
+
+Var
+  cont:inteiro
+  num, soma, media:real
+
+ 
+Inicio
+ 
+  soma<-0
+  para cont de 1 ate 5 passo 1 faca
+    escreval("Digite o Número")
+    leia(num)
+    soma<-soma+num
+    media<-soma/cont
+ 
+  fimpara
+  escreval("Total da soma: ", soma)
+  escreval("A média: ", media)
+ 
+fimalgoritmo

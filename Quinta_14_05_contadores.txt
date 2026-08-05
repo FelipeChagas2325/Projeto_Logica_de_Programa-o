@@ -1,0 +1,23 @@
+Algoritmo "Quinta_14_05_contadores"
+
+
+
+Var
+
+contMais,contMenos: inteiro
+
+Inicio
+contMais<-0
+contMenos<-0
+
+contMais<-contMais +1
+contMenos<-contMenos -1
+
+
+escreval("Contador mais: ", contMais)
+escreval("Contador menor: ", contMenos)
+
+
+
+
+fimalgoritmo

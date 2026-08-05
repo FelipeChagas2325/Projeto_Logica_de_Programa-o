@@ -1,0 +1,36 @@
+Algoritmo "Quinta_14_05_operadores"
+
+
+Var
+ respSoma,respSub,respDiv,respMul,respExp,respMod,num1,num2:real
+
+
+
+Inicio
+//Mostrando valores na tela para o usuário e pula linha
+escreval("Utilizando operadores no visualg")
+
+
+//Leia está recendo valores na tela para o usuário e pula linha 
+escreval("Insira o primeiro número")
+leia(num1)
+escreval("Insira o segundo número")
+leia(num2)
+
+//Realizando operações com os valores recebidos
+respSoma<-num1+num2
+respSub<-num1-num2
+respDiv<-num1/num2
+respMul<-num1*num2
+respExp<-num1^num2
+respMod<-num1%num2
+
+//Mostrando valores na tela
+escreval("O resultado da Soma " ,respSoma)
+escreval("O resultado da Subtração " ,respSub)
+escreval("O resultado da Divisão " ,respDiv)
+escreval("O resultado da Multiplicação " ,respMul)
+escreval("O resultado da Exponêncial " ,respExp)
+escreval("O resultado do Resto da Divisão " ,respMod)
+
+fimalgoritmo

@@ -1,0 +1,24 @@
+Algoritmo "Terca_19_05_verificandoNumeroPar"
+
+// Disciplina: Algoritmos
+// Professor: Conrado Salomé Ribeiro
+// Descrição: Descreva o que o algoritmo faz
+// Autor(a): Nome do(a) aluno(a)
+// Data: 19/05/2026
+
+Var
+numero: real
+
+
+Inicio
+escreval ("Digite um número:")
+leia(numero)
+
+se (numero % 2 = 0) entao
+ escreval("O número " ,numero, " é par") 
+senao
+ escreval("O número " ,numero, " é impar")
+fimse
+
+
+fimalgoritmo

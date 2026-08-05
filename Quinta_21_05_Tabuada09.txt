@@ -1,0 +1,24 @@
+Algoritmo "Quinta_21_05_Tabuada09"
+
+
+
+Var
+i, valorInicial, valorFinal, p: inteiro
+
+
+Inicio
+i<-0
+valorInicial<-0
+valorFinal<-10
+p<-1
+
+
+para i de valorInicial ate valorFinal passo p faca
+escreval("9 x ",i, " = ",i*9)
+
+fimpara
+
+
+
+
+fimalgoritmo

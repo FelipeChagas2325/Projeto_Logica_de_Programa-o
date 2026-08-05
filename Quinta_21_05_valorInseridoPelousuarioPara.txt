@@ -1,0 +1,27 @@
+Algoritmo "Quinta_21_05_valorInseridoPelousuarioPara"
+
+// Disciplina: Algoritmos
+// Professor: Conrado Salomé Ribeiro
+// Descrição: Descreva o que o algoritmo faz
+// Autor(a): Nome do(a) aluno(a)
+// Data: 21/05/2026
+
+Var
+i, valorInicial, valorFinal, p: inteiro
+
+
+Inicio
+i<-0
+valorInicial<-1
+valorFinal<-10
+p<-2
+
+
+para i de valorInicial ate valorFinal passo p faca
+escreval("Valor de i: ",i)
+
+fimpara
+
+
+
+fimalgoritmo
